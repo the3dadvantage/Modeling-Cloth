@@ -58,7 +58,7 @@ def set_key_coords(coords, key, ob):
     """Writes a flattened array to one of the object's shape keys."""
     ob.data.shape_keys.key_blocks[key].data.foreach_set("co", coords.ravel())
     ob.data.update()
-    # Workaround for dependancy graph issue
+    # Workaround for dependency graph issue
     ob.data.shape_keys.key_blocks[key].mute = True
     ob.data.shape_keys.key_blocks[key].mute = False
     
